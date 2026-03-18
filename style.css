@@ -1,0 +1,65 @@
+/* Style général */
+body {
+  background-color: #f7f7f7; /* Gris très clair pour faire ressortir le blanc */
+  font-family: 'Lora', serif; /* Ou sans-serif selon ton goût */
+  color: #333;
+  margin: 0;
+}
+
+/* 1. Le Container pour centrer le contenu */
+.container {
+  width: 700px;
+  margin: 40px auto;
+}
+
+/* 2. Les Cartes Blanches */
+.card-white {
+  background-color: white;
+  padding: 40px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.1);
+  border-radius: 4px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* 3. Les Titres */
+h1, h2, h3 {
+  color: #1a73e8;
+}
+
+/* 4. L'image de profil */
+.img-circle {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* 5. Liste horizontale pour les réseaux */
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+.list-inline li {
+  display: inline;
+  padding: 10px;
+}
+
+/* 6. Un bouton bleu pour ton lien TikTok */
+.btn-blue {
+  background-color: #1a73e8;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-top: 20px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #1557b0;
+  color: white;
+  text-decoration: none;
+}
